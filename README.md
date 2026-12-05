@@ -4,18 +4,6 @@
 
 ![alt text](image-1.png)
 
-## Что в репозитории
-
-| Файл | Назначение |
-|------|------------|
-| `NVPermissiveEFI.efi` | EFI-разблокировщик. Достаточно скачать только этот файл |
-| `shellx64.efi` | EFI Shell для входа в окружение EFI перед запуском разблокировщика |
-| `NvStrapsReBar.exe` | Инструмент для Windows |
-| `NvStrapsReBar.ffs` | |
-| `NVIDIADriver_RCTSE_616.92_64bit_Win10Win11_DCH_20261013_Experimental.exe` | Перепакованный Windows-драйвер, версия 616.92, с поддержкой трассировки лучей |
-| `NVIDIADriver_RCTSE_582.78_64bit_Win10Win11_DCH_20261001_Experimental_ga10x_GRPCIeGen2andPowerlimitUnlock.exe` | Старая версия перепакованного драйвера |
-
-
 ## Инструкция для Windows
 
 ### Разблокировка с помощью NVPermissiveEFI.efi
